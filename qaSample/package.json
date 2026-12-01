@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@nuxtjs/bulma": "^1.2.1",
-    "firebase": "^7.1.0",
+    "firebase": "^10.9.0",
     "moment": "^2.24.0",
-    "nuxt": "^2.0.0",
+    "nuxt": "^4.6.4",
     "vee-validate": "^2.2.15"
   },
   "devDependencies": {}
